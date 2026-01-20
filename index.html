@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affogatox Coffee by Javaphile | Khar West</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: #f6f6f6;
+        color: #333;
+        line-height: 1.7;
+    }
+
+    /* HERO */
+    .hero {
+        height: 100vh;
+        background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.5)),
+        url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #fff;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+        margin-bottom: 10px;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+        max-width: 750px;
+        margin: auto;
+    }
+
+    .badge {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 22px;
+        background: #c89b3c;
+        border-radius: 25px;
+        font-weight: bold;
+        color: #000;
+    }
+
+    section {
+        padding: 80px 10%;
+        background: #fff;
+    }
+
+    section:nth-child(even) {
+        background: #f1f1f1;
+    }
+
+    h2 {
+        font-size: 2.4rem;
+        margin-bottom: 30px;
+        color: #1e1e1e;
+    }
+
+    .info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+    }
+
+    .info-box {
+        background: #fff;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .info-box h3 {
+        margin-top: 0;
+        color: #6b3e26;
+    }
+
+    /* MENU */
+    .menu-category {
+        margin-bottom: 50px;
+    }
+
+    .menu-category h3 {
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+        color: #6b3e26;
+    }
+
+    .menu-item {
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px dashed #ccc;
+        padding: 8px 0;
+    }
+
+    /* MAP */
+    iframe {
+        width: 100%;
+        height: 400px;
+        border: none;
+        border-radius: 15px;
+    }
+
+    /* FOOTER */
+    footer {
+        background: #111;
+        color: #bbb;
+        text-align: center;
+        padding: 30px;
+    }
+
+    /* WHATSAPP */
+    .whatsapp {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        width: 60px;
+        height: 60px;
+        background: #25d366;
+        color: #fff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        text-decoration: none;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        z-index: 999;
+    }
+
+    .whatsapp:hover {
+        background: #1ebe5b;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h1>Affogatox Coffee</h1>
+        <p>by Javaphile — A cozy café in Khar West known for delicious affogatos, gelatos, mochi,
+           and expertly brewed coffee in a warm and inviting space.</p>
+        <div class="badge">⭐ 4.0 Rating · ₹400–600</div>
+    </div>
+</div>
+
+<!-- BASIC INFO -->
+<section>
+    <h2>Café Information</h2>
+    <div class="info-grid">
+        <div class="info-box">
+            <h3>☕ Type</h3>
+            <p>Café</p>
+        </div>
+        <div class="info-box">
+            <h3>⏰ Timings</h3>
+            <p>Closed now<br><strong>Opens at 7:00 AM</strong></p>
+        </div>
+        <div class="info-box">
+            <h3>💬 Popular For</h3>
+            <p>Affogatos, Gelatos, Mochi, Specialty Coffee, Cozy Atmosphere</p>
+        </div>
+    </div>
+</section>
+
+<!-- MENU -->
+<section>
+    <h2>Menu</h2>
+
+    <div class="menu-category">
+        <h3>Coffee Classics</h3>
+        <div class="menu-item"><span>Latte</span><span>₹230</span></div>
+        <div class="menu-item"><span>Cappuccino</span><span>₹120</span></div>
+        <div class="menu-item"><span>Flat White</span><span>₹230</span></div>
+        <div class="menu-item"><span>Cortado</span><span>₹200</span></div>
+        <div class="menu-item"><span>Macchiato</span><span>₹170</span></div>
+        <div class="menu-item"><span>Espresso</span><span>₹160</span></div>
+        <div class="menu-item"><span>Iced Espresso</span><span>₹180</span></div>
+        <div class="menu-item"><span>Americano</span><span>₹190</span></div>
+        <div class="menu-item"><span>Iced Americano</span><span>₹200</span></div>
+    </div>
+
+    <div class="menu-category">
+        <h3>Signature & Cold Brews</h3>
+        <div class="menu-item"><span>Cold Brew</span><span>₹220</span></div>
+        <div class="menu-item"><span>Citrus Cold Brew</span><span>₹240</span></div>
+        <div class="menu-item"><span>Coffee Tonic</span><span>₹260</span></div>
+        <div class="menu-item"><span>Ginger Ale Coffee</span><span>₹260</span></div>
+        <div class="menu-item"><span>Creme Cold Brew</span><span>₹270</span></div>
+        <div class="menu-item"><span>Java Brew Shot</span><span>₹250</span></div>
+    </div>
+
+    <div class="menu-category">
+        <h3>Frappes</h3>
+        <div class="menu-item"><span>Mocha / Caramel / Cinnamon / Bubblegum</span><span>₹290–330</span></div>
+        <div class="menu-item"><span>Tiramisu / Irish / Mint Mocha</span><span>₹340–350</span></div>
+        <div class="menu-item"><span>Java Chip / Banana Peanut</span><span>₹360</span></div>
+    </div>
+
+    <div class="menu-category">
+        <h3>Desserts & Bakery</h3>
+        <div class="menu-item"><span>French Butter Croissant</span><span>₹170</span></div>
+        <div class="menu-item"><span>Almond Croissant</span><span>₹250</span></div>
+        <div class="menu-item"><span>Cinnamon Rolls</span><span>₹250</span></div>
+        <div class="menu-item"><span>Lemon / Carrot Cake</span><span>₹250–275</span></div>
+        <div class="menu-item"><span>Mochi (4 pcs)</span><span>₹600</span></div>
+        <div class="menu-item"><span>Make Your Own Sundae</span><span>₹950</span></div>
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section>
+    <h2>What People Say</h2>
+    <p><strong>⭐ 4.0 (324 reviews)</strong></p>
+    <p>
+        Customers love the delicious affogatos, gelatos, and mochi.
+        The café is praised for its cozy and inviting atmosphere and friendly, attentive service.
+        Some reviews mention the space is small, adding to its intimate café vibe.
+    </p>
+</section>
+
+<!-- LOCATION -->
+<section>
+    <h2>Location</h2>
+    <p><strong>Address:</strong> Plot No 483, Asha Apartments, 17th Rd, Khar West, Mumbai, Maharashtra 400052</p>
+    <p><strong>Plus Code:</strong> 3RCJ+94 Mumbai, Maharashtra</p>
+
+    <iframe 
+      src="https://www.google.com/maps?q=Plot%20No%20483,%2017th%20Rd,%20Khar%20West,%20Mumbai&output=embed">
+    </iframe>
+</section>
+
+<!-- CONTACT -->
+<section>
+    <h2>Contact</h2>
+    <div class="info-grid">
+        <div class="info-box">
+            <h3>📞 Phone</h3>
+            <p>091520 00229</p>
+        </div>
+        <div class="info-box">
+            <h3>💬 WhatsApp</h3>
+            <p>Available for enquiries</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Affogatox Coffee by Javaphile | Informational Website</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919152000229" target="_blank">💬</a>
+
+</body>
+</html>
